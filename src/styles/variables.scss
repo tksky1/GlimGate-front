@@ -1,0 +1,40 @@
+// 颜色变量
+$primary-color: #4f46e5;
+$secondary-color: #3b82f6;
+$success-color: #10b981;
+$warning-color: #f59e0b;
+$danger-color: #ef4444;
+$info-color: #6b7280;
+
+// 背景色
+$bg-primary: linear-gradient(135deg, #4f46e5 0%, #3b82f6 100%);
+$bg-white: #ffffff;
+$bg-light: #f8f9fa;
+
+// 文字颜色
+$text-primary: #303133;
+$text-regular: #606266;
+$text-secondary: #909399;
+$text-placeholder: #c0c4cc;
+
+// 边框颜色
+$border-light: #ebeef5;
+$border-base: #dcdfe6;
+$border-dark: #d4d7de;
+
+// 阴影
+$shadow-light: 0 2px 12px 0 rgba(0, 0, 0, 0.1);
+$shadow-base: 0 4px 20px rgba(0, 0, 0, 0.1);
+$shadow-dark: 0 8px 30px rgba(0, 0, 0, 0.15);
+
+// 圆角
+$border-radius-small: 4px;
+$border-radius-base: 8px;
+$border-radius-large: 12px;
+
+// 间距
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 32px;
